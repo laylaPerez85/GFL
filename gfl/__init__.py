@@ -13,3 +13,7 @@
 #  limitations under the License.
 
 import gfl.env_detect
+
+
+def __version__():
+    return "0.2.0"
