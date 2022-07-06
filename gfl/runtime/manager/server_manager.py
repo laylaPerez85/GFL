@@ -13,6 +13,7 @@
 #  limitations under the License.
 
 from ..config import GflConfig
+from gfl.core.db import DB
 from gfl.core.fs import FS
 from gfl.core.node import GflNode
 
@@ -24,6 +25,7 @@ class ServerManager(object):
         self.__fs = fs
         self.__node = node
         self.__config = config
+        self.__db = DB(fs.path.sqlite_file())
 
     @property
     def config(self) -> GflConfig:
