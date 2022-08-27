@@ -46,3 +46,4 @@ class DatasetMeta(Metadata):
     status: DatasetStatus = DatasetStatus.NEW
     size: int = 0
     used_cnt: int = 0
+    request_cnt: int = 0
